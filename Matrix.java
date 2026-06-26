@@ -20,5 +20,20 @@ public class Matrix {
         }
         System.out.println("Max value in matrix: " + max);
         System.out.println("Tại vị trí: [" + indexRow + "][" + indexCol + "]");
+
+        double min = matrix[0][0];
+        int indexRow1 = 0;
+        int indexCol1 = 0;
+        for (int i = 0; i < matrix.length; i++) {
+            for (int j = 0; j < matrix[i].length; j++) {
+                if (min > matrix[i][j]) {
+                    min = matrix[i][j];
+                    indexRow1 = i;
+                    indexCol1 = j;
+                }
+            }
+        }
+        System.out.println("Min value in matrix: " + min);
+        System.out.println("Tại vị trí: [" + indexRow1 + "][" + indexCol1 + "]");
     }
 }
